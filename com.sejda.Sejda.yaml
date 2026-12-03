@@ -26,9 +26,9 @@ modules:
         filename: sejda-pdf-desktop.deb
         only-arches:
           - x86_64
-        sha256: a639908c6bc0a845162e1fafdb46939986c904d82e2cb9bc4a7db2ba33cb3c3e
-        size: 269105106
-        url: https://downloads.sejda-cdn.com/sejda-desktop_7.10.2_amd64.deb
+        sha256: f92fd6e56e4b044af6a82d61d0e396acc524dfe3972b2e365b257816e42b2213
+        size: 263717792
+        url: https://downloads.sejda-cdn.com/sejda-desktop_7.10.3_amd64.deb
         x-checker-data:
           is-main-source: true
           type: html
